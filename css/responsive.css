@@ -1,0 +1,30 @@
+@media (max-width: 900px) {
+  .sidebar { transform: translateX(-100%); visibility: hidden; transition: transform .2s, visibility .2s; }
+  body.menu-open .sidebar { transform: none; visibility: visible; }
+  body.menu-open .backdrop { display: block; position: fixed; inset: 0; background: rgba(0,0,0,.45); z-index: 20; }
+  .main { margin-left: 0; }
+  .menu-btn { display: inline-flex; }
+}
+@media (max-width: 640px) {
+  .content { padding: .9rem; }
+  .topbar { padding: .7rem .9rem; }
+  .topbar .who { display: none; }
+  .stats { grid-template-columns: 1fr 1fr; }
+  .form-grid { grid-template-columns: 1fr; }
+  .book-grid { grid-template-columns: 1fr 1fr; gap: .7rem; }
+  .book-card .cover { height: 190px; }
+  .panel { padding: .9rem; }
+  input, select, textarea { font-size: 16px; }
+  /* Tabel berubah menjadi kartu */
+  table.responsive thead { display: none; }
+  table.responsive tr { display: block; border: 1px solid var(--border); border-radius: 10px; margin-bottom: .7rem; padding: .3rem .2rem; }
+  table.responsive td { display: flex; justify-content: space-between; gap: .8rem; border: 0; padding: .35rem .6rem; text-align: right; overflow-wrap: anywhere; }
+  table.responsive td::before { content: attr(data-label); font-weight: 700; color: var(--muted); text-align: left; flex: none; }
+  table.responsive td .actions { justify-content: flex-end; }
+}
+@media print {
+  .sidebar, .topbar, .toolbar, #toasts, .no-print { display: none !important; }
+  .main { margin: 0; }
+  body { background: #fff; }
+  .panel, .stat { box-shadow: none; border: 1px solid #ccc; }
+}

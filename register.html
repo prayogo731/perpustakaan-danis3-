@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registrasi - Perpustakaan Digital</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="register" class="auth-body">
+  <main class="auth-card">
+    <div class="auth-brand"><i class="fa-solid fa-user-plus"></i><h1>Daftar Anggota</h1><p>PERPUSTAKAAN DIGITAL</p></div>
+    <form id="registerForm" novalidate>
+      <div class="alert" id="formMsg" hidden></div>
+      <label>Nama lengkap<input name="full_name" maxlength="100" autocomplete="name" required></label>
+      <label>Email<input type="email" name="email" autocomplete="email" required></label>
+      <label>Nomor telepon<input type="tel" name="phone" maxlength="20" autocomplete="tel" required></label>
+      <label>Alamat<textarea name="address" rows="2" maxlength="300" required></textarea></label>
+      <label>Password (minimal 8 karakter)<input type="password" name="password" autocomplete="new-password" required></label>
+      <label>Ulangi password<input type="password" name="confirm" autocomplete="new-password" required></label>
+      <button type="submit" class="btn btn-primary btn-block">Daftar</button>
+      <a href="login.html" class="btn btn-outline btn-block">Sudah punya akun? Masuk</a>
+    </form>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.117.0/dist/umd/supabase.js"></script>
+  <script src="js/supabase.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
